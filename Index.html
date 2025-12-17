@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DZ_7</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <div class="container mt-3 ">
+        <form name="toDoForm" class="input-group mb-3">
+            <button class="btn btn-outline-secondary clear" type="button">🗑</button>
+            <input name="title" type="text" class="form-control" placeholder="Recipient’s title" aria-label="Recipient’s username" aria-describedby="button-addon2">
+            <button class="btn btn-outline-primary" type="button">❌</button>
+            <button class="btn btn-outline-secondary" type="submit" id="button-addon2">Save</button>
+        </form>
+        <ul class="list-group list">
+        </ul>
+        <div class="text-end mt-2">
+            <span class="text-muted me-2">Размер текста:</span>
+            <button class="btn btn-outline-secondary btn-sm me-1" type="button" id="decrease-font">-</button>
+            <button class="btn btn-outline-secondary btn-sm" type="button" id="increase-font">+</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+    <script src="./script.js"></script>
+</body>
+
+</html>

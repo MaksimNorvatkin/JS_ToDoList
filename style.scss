@@ -1,0 +1,26 @@
+.item {
+    display: flex;
+    justify-content: space-between;
+}
+
+* {
+    user-select: none;
+}
+
+i {
+    margin-left: 15px;
+}
+
+.done {
+    background-color: green;
+}
+.strikethrough {
+  text-decoration: line-through;
+}
+.item span {
+    cursor: pointer;
+}
+.btn-outline-primary {
+    margin-left: 5px;
+}
+
